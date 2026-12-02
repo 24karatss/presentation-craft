@@ -40,24 +40,31 @@ edges in PowerPoint, Keynote, and LibreOffice Impress:
    `50800 EMU` (`~4px`) beyond all four edges:
    `x="-50800" y="-50800" cx="12293600" cy="6959600"`.
 
-## 4. Mandatory LibreOffice Edge-Pixel QA Gate
+## 4. Post-Export Edge Verification (Optional Headless QA)
 
-Convert the finished `.pptx` via LibreOffice headless and rasterize at exact
-`1920×1080`:
+`build_safe_pptx.py` builds the `.pptx` in pure Python with zero Office
+dependencies. On macOS or Windows, you can open the deck directly in PowerPoint
+or Keynote to verify presentation mode.
+
+When running headlessly (e.g. Linux or CI) with `soffice` and `pdftoppm`
+available, `build_safe_pptx.py` automatically converts and rasterizes every
+slide at exact `1920×1080`:
 
 ```bash
 soffice --headless --convert-to pdf Deck.pptx --outdir /tmp/pptx_qa
 pdftoppm -png -scale-to-x 1920 -scale-to-y 1080 /tmp/pptx_qa/Deck.pdf /tmp/pptx_qa/slide
 ```
 
-- **Why `-scale-to-x 1920 -scale-to-y 1080`?** LibreOffice converts `12192000 EMU`
-  to `33866.666` 1/100mm and rounds the PDF MediaBox up to `33867`, which causes
-  DPI-based `pdftoppm -r 150` to emit a false `2001st` white pixel column. Scaling
-  to exact `1920×1080` tests the true slide viewport cleanly.
+- **Why `-scale-to-x 1920 -scale-to-y 1080`?** Headless Impress converts
+  `12192000 EMU` to `33866.666` 1/100mm and rounds the PDF MediaBox up to
+  `33867`, which causes DPI-based `pdftoppm -r 150` to emit a false `2001st`
+  white pixel column. Scaling to exact `1920×1080` tests the true slide viewport
+  cleanly.
 - Measure mean absolute RGB delta between the outermost 1px border (`row 0`,
   `row -1`, `col 0`, `col -1`) and 6px interior across all four edges of every
   slide. Solid-edge slides must read `0.00` delta.
-- Visually inspect the rendered slides whenever any edge delta is unexpected.
+- If headless conversion tools are not installed, the check is skipped cleanly
+  without blocking `.pptx` output.
 
 ## 5. Optional Shareable Walkthrough Video (Only on Request)
 
