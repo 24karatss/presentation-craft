@@ -116,13 +116,13 @@ def build_pptx(slide_pngs, videos_map, out_path):
     theme_xml = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="CleanStage">
   <a:themeElements>
-    <a:clrScheme name="Clean">
+    <a:clrScheme name="CleanNeutral">
       <a:dk1><a:srgbClr val="111111"/></a:dk1><a:lt1><a:srgbClr val="FFFFFF"/></a:lt1>
-      <a:dk2><a:srgbClr val="222222"/></a:dk2><a:lt2><a:srgbClr val="F4F5F4"/></a:lt2>
-      <a:accent1><a:srgbClr val="1F5E3B"/></a:accent1><a:accent2><a:srgbClr val="D98A1C"/></a:accent2>
-      <a:accent3><a:srgbClr val="C84B24"/></a:accent3><a:accent4><a:srgbClr val="333333"/></a:accent4>
-      <a:accent5><a:srgbClr val="666666"/></a:accent5><a:accent6><a:srgbClr val="999999"/></a:accent6>
-      <a:hlink><a:srgbClr val="1F5E3B"/></a:hlink><a:folHlink><a:srgbClr val="C84B24"/></a:folHlink>
+      <a:dk2><a:srgbClr val="222222"/></a:dk2><a:lt2><a:srgbClr val="F4F4F4"/></a:lt2>
+      <a:accent1><a:srgbClr val="222222"/></a:accent1><a:accent2><a:srgbClr val="444444"/></a:accent2>
+      <a:accent3><a:srgbClr val="666666"/></a:accent3><a:accent4><a:srgbClr val="888888"/></a:accent4>
+      <a:accent5><a:srgbClr val="AAAAAA"/></a:accent5><a:accent6><a:srgbClr val="CCCCCC"/></a:accent6>
+      <a:hlink><a:srgbClr val="111111"/></a:hlink><a:folHlink><a:srgbClr val="555555"/></a:folHlink>
     </a:clrScheme>
     <a:fontScheme name="CleanFonts"><a:majorFont><a:latin typeface="Inter"/><a:ea typeface=""/><a:cs typeface=""/></a:majorFont><a:minorFont><a:latin typeface="Inter"/><a:ea typeface=""/><a:cs typeface=""/></a:minorFont></a:fontScheme>
     <a:fmtScheme name="ZeroBorder">
