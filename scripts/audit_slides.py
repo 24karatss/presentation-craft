@@ -49,10 +49,27 @@ window.addEventListener('load', () => {
 """
 
 def find_chrome():
-    for name in ("chromium-browser", "chromium", "google-chrome", "google-chrome-stable"):
-        if shutil.which(name):
-            return name
-    raise RuntimeError("No Chromium/Chrome binary found on PATH.")
+    for name in (
+        "chromium-browser", "chromium", "google-chrome", "google-chrome-stable",
+        "microsoft-edge", "msedge", "chrome",
+    ):
+        found = shutil.which(name)
+        if found:
+            return found
+    # Standard macOS & Windows install locations
+    candidates = [
+        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "/Applications/Chromium.app/Contents/MacOS/Chromium",
+        "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+    ]
+    for path in candidates:
+        if Path(path).exists():
+            return path
+    raise RuntimeError("No Chrome, Chromium, or Edge binary found.")
 
 def main():
     ap = argparse.ArgumentParser()
