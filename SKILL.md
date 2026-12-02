@@ -56,8 +56,8 @@ automated deck template:
      **hairline-divided architectural columns**, and generous negative space.
 4. **Write natural, flowing human copy:**
    - **No staccato two-fragment headlines:** Avoid `Short phrase. Second short
-     phrase.` (e.g. `"Simple grain. Endless nourishment."`). Write natural,
-     flowing sentences (`"A humble grain that quietly nourishes the world."`).
+     phrase.` (e.g. `"Fast speed. Zero friction."`). Write natural, flowing
+     sentences (`"Built to move teams faster without adding extra friction."`).
    - **No middle-dot buzzword chains:** Never format taglines or footers as
      `Concept A · Concept B · Concept C`.
    - **Normal human numbering:** Write `1.`, `2.`, `3.`, `4.` with the period
@@ -67,7 +67,7 @@ automated deck template:
      or footer chrome.
 5. **Respect natural line breaks:**
    - Never artificially force short or medium headlines onto two lines when open
-     horizontal space exists (e.g. `White Rice`, `Brown & Parboiled`, or a top
+     horizontal space exists (e.g. `Standard Plan`, `Enterprise Tier`, or a top
      title with full canvas width). Break lines only deliberately for balance.
 6. **Give complex diagrams their own slide:**
    - Never cram multi-part schematics, anatomical illustrations, or layered
