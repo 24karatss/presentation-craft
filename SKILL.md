@@ -91,9 +91,10 @@ automated deck template:
    `1920×1080` PNGs).
 2. **Render & run the automated DOM collision audit:**
    ```bash
-   nice -n 15 python3 scripts/audit_slides.py --html-dir ./html --out-dir ./out --pdf Deck.pdf
+   python3 scripts/audit_slides.py --html-dir ./html --out-dir ./out --pdf Deck.pdf
    ```
-   - Renders every slide via headless Chromium at exact `1920×1080`.
+   - Renders every slide via headless Chrome/Chromium/Edge (macOS, Windows, Linux)
+     at exact `1920×1080`.
    - Checks every leaf text bounding box for **zero overlaps** and **zero
      viewport clipping** (catches broken wraps/collisions before anyone sees
      them).
@@ -103,15 +104,15 @@ automated deck template:
      your image reader. Audit line breaks, orphan words, photo seams (sample
      exact edge RGB when blending dark photos into slide backgrounds), contrast,
      and whitespace balance. Fix any issue before packaging `.pptx`.
-4. **Package stage-safe hybrid `.pptx` (with LibreOffice QA gate):**
+4. **Package stage-safe hybrid `.pptx`:**
    ```bash
-   nice -n 15 python3 scripts/build_safe_pptx.py --slides-dir ./out/slides --out ./out/Deck.pptx
+   python3 scripts/build_safe_pptx.py --slides-dir ./out/slides --out ./out/Deck.pptx
    ```
-   - See [references/pptx-ooxml-spec.md](./references/pptx-ooxml-spec.md) for
+   - Pure Python OOXML—no Office suite required to build. Automatically applies
      all 4 edge-borderline fixes (`<a:ln><a:noFill/></a:ln>`, zeroed
-     `theme1.xml`, matched `<p:bg>`, `50800 EMU` 4px overscan), optional
-     full-bleed 16:9 auto-playing MP4 embedding, and the mandatory LibreOffice
-     `1920×1080` outer-edge-pixel audit.
+     `theme1.xml`, edge-sampled `<p:bg>`, `50800 EMU` 4px overscan), supports
+     optional full-bleed 16:9 auto-playing MP4 embedding, and runs automated
+     post-export edge-pixel checks whenever a headless slide converter is
+     installed—see [references/pptx-ooxml-spec.md](./references/pptx-ooxml-spec.md).
 5. **Deliver cleanly:** Hand the user the verified `.pptx` (and review `.pdf` if
-   iterating). Report exact slide count, DOM audit result, and LibreOffice edge
-   check status.
+   iterating). Report exact slide count, DOM audit result, and verification status.
