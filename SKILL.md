@@ -29,10 +29,29 @@ Before building slide layouts, confirm only what is not already specified:
    - Always ship a **stage-safe hybrid `.pptx`** (and an exact 16:9 `.pdf` when
      the user wants to review/comment).
    - **Never** build an offline HTML Keynote backup unless explicitly asked.
-4. **Authentic source assets:** Ask for or locate real brand assets upfront
-   (`.glb` 3D models, real product screenshots, brand logos/SVGs, authentic
-   photography, or Figma frames). Never substitute procedural 3D proxies, fake
-   drawn UI chrome, or lookalike approximations.
+4. **Logos, brand & source assets (always ask upfront):**
+   - Ask whether the deck is for a specific brand, organization, or event—and
+     request **official logo files (SVG or transparent PNG)**, brand
+     colors/fonts, real product screenshots, photography, `.glb` 3D models, or
+     Figma frames before designing. Never draw fake/approximate brand logos from
+     memory or substitute procedural 3D proxies or fake UI chrome.
+5. **Photography & visual sourcing (stock vs. image generation):**
+   - **Prefer curated real stock photography** (royalty-free sources such as
+     **Unsplash**, **Pexels**, or **Wikimedia Commons** for documentary,
+     cultural, geographic, or historical subjects) whenever the slide needs
+     real people, places, architecture, or editorial documentary scenes—even if
+     your environment has an image-generation tool.
+   - **If no image generator is available:** Source high-resolution (`≥ 1600px`
+     wide) royalty-free stock photos locally into `./assets/`, or pair clean
+     photography with bespoke inline `<svg>` diagrams and bold typographic
+     slides.
+   - **Use image generation (when available)** mainly for bespoke studio
+     still-lifes, seamless color-matched hero backdrops, or conceptual visuals
+     you cannot find in stock libraries.
+   - **Visual hygiene:** Download all sourced images locally (never rely on
+     fragile remote URLs), inspect every downloaded image visually, and reject
+     any watermarked preview, blurry low-res crop, or cheesy corporate stock
+     cliche (e.g., stiff handshake/pointing-at-whiteboard photos).
 
 ## 2. Core Design & Anti-AI-Slop Rules
 
