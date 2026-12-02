@@ -39,22 +39,29 @@ Before building slide layouts, confirm only what is not already specified:
 Every slide must read like a seasoned human art director built it—never like an
 automated deck template:
 
-1. **Don't shy away from pure white (`#FFFFFF`):**
-   - Defaulting reflexively to warm beige/cream parchment (`#F7F3EA`) + muted
-     earth tones is a loud AI tell. Use crisp pure `#FFFFFF` confidently on
-     light slides so typography, photography, and bold color blocks pop cleanly.
-     Use warm off-white only when the brand or subject genuinely calls for paper
-     warmth.
-2. **Zero boilerplate chrome or filler labels:**
+1. **Derive a fresh visual system for every topic or brand:**
+   - Choose a bespoke color palette and font pairing from the user's brand
+     guidelines or the subject's own character (e.g. crisp monochrome + one
+     vivid brand accent, deep navy/cobalt for fintech, bold poster primaries for
+     a creative talk, or organic tones only when the topic genuinely calls for
+     them). Never reuse a canned palette or copy a fixed slide-by-slide
+     sequence—treat [references/design-patterns.md](./references/design-patterns.md)
+     as a mix-and-match vocabulary, not a template.
+2. **Don't shy away from pure white (`#FFFFFF`):**
+   - Defaulting reflexively to warm beige/cream parchment + muted earth tones is
+     a loud AI tell. Use crisp pure `#FFFFFF` confidently on light slides so
+     typography, photography, and bold color blocks pop cleanly. Use warm
+     off-white only when the brand or subject genuinely calls for paper warmth.
+3. **Zero boilerplate chrome or filler labels:**
    - Do **not** add running top headers (`TOPIC · SUBTITLE`), slide numbers
      (`01 / 08`), bottom keyword footers, or decorative all-caps eyebrow kickers
      (`PRACTICAL TAKEAWAY`, `KEY METRICS`, `OVERVIEW BRIEF`) unless the user
      explicitly asks for them. Let every slide breathe purely on its content.
-3. **Eliminate boxed SaaS card grids:**
+4. **Eliminate boxed SaaS card grids:**
    - Avoid rows of rounded white drop-shadow cards with tiny icons. Instead use
      **full-bleed edge-to-edge color columns**, **50/50 full-bleed splits**,
      **hairline-divided architectural columns**, and generous negative space.
-4. **Write natural, flowing human copy:**
+5. **Write natural, flowing human copy:**
    - **No staccato two-fragment headlines:** Avoid `Short phrase. Second short
      phrase.` (e.g. `"Fast speed. Zero friction."`). Write natural, flowing
      sentences (`"Built to move teams faster without adding extra friction."`).
@@ -65,20 +72,20 @@ automated deck template:
    - **Quiet closers:** Let the closing slide stand on ONE clear statement (or
      brand/contact lockup). Do not dilute it with a second explanatory sub-line
      or footer chrome.
-5. **Respect natural line breaks:**
+6. **Respect natural line breaks:**
    - Never artificially force short or medium headlines onto two lines when open
      horizontal space exists (e.g. `Standard Plan`, `Enterprise Tier`, or a top
      title with full canvas width). Break lines only deliberately for balance.
-6. **Give complex diagrams their own slide:**
+7. **Give complex diagrams their own slide:**
    - Never cram multi-part schematics, anatomical illustrations, or layered
      diagrams into a small floating pill or narrow sidebar badge. Give a rich
      visual its own spacious slide with external hairline leader lines pointing
      directly to each real part.
-7. **Vary layout rhythm slide to slide:**
+8. **Vary layout rhythm slide to slide:**
    - Alternate dark/color hero slides, crisp `#FFFFFF` editorial spreads,
      full-bleed splits, photography spreads, and clean diagrams so no two
      consecutive slides repeat the exact same template.
-8. **Enforce contrast and alignment mathematically:**
+9. **Enforce contrast and alignment mathematically:**
    - High-LRV fills (yellow, warm gold, pale tints) always take dark ink—never
      white on light yellow/gold.
    - Lock exact horizontal row baseline parity across comparison columns and
