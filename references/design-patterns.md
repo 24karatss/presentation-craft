@@ -57,7 +57,7 @@ Rotate across these layouts so consecutive slides feel fresh and intentional:
      orphan labels inside a small decorative shape.
 5. **Clean 50/50 Full-Bleed Comparison Split:**
    - Left 50% crisp `#FFFFFF` vs. right 50% deep brand color.
-   - Single-line headings (`White Rice` | `Brown & Parboiled`) when horizontal
+   - Single-line headings (`Standard Plan` | `Enterprise Tier`) when horizontal
      space allows, identical `top` offset on both comparison lists so every row
      shares an exact horizontal baseline across the seam.
 6. **Dark Architectural 3-Column Grid:**
